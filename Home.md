@@ -4,7 +4,7 @@
 
 # Nature Zen
 
-A game which consists of tiles that look like coth. (See picture.)
+A game which consists of tiles that look like cloth. (See picture.)
 In this game, the different patterns on the cloth represent different types of worlds, such as forests, cities, oceans, rivers, mountains.
 
 ### Main Features (Not everything)
