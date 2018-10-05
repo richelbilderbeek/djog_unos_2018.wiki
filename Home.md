@@ -21,3 +21,4 @@ In this game, the different patterns on the cloth represent different types of w
 - More detailed worlds with planets etc.
 - Draw graphics
 
+[_Also look at the wikia (W.I.P)_](https://naturezen.wikia.com/wiki/NatureZen_Wiki)
