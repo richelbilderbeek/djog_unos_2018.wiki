@@ -1,6 +1,6 @@
 # Welcome to the djog_unos_2018 wiki!
 
-![Image of the prototype](https://github.com/richelbilderbeek/djog_unos_2018/raw/master/pics/IMG_20180907_215839.jpg)
+![Image of the prototype](https://github.com/richelbilderbeek/djog_unos_2018/raw/master/pics/20180923.png)
 
 # Nature Zen
 
