@@ -12,6 +12,14 @@ They can merge into eachother by going in another tile that is in the same state
 
 If you stay alive you will grand currenty overtime that you can spend on tiles.
 
-# What Is The Goal
+## Goal
 
 Keeping the zen to stay alive.
+
+## Tiles
+
+ * [[Tiles]]
+
+## Living beings
+
+ * [[Living beings]]
