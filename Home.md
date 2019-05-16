@@ -7,6 +7,8 @@
 A game which consists of tiles that look like cloth. (See picture.)
 In this game, the different patterns on the cloth represent different types of worlds, such as forests, cities, oceans, rivers, mountains.
 
+ * [[Manual]]
+
 ### Main Features (Not everything)
 
 - The player can move these tiles to alter the world and the creatures who live on it.
