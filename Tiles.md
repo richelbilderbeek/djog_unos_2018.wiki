@@ -1,6 +1,6 @@
 # Tiles
 
-# What Tiles Can Merge In Eachother
+# What Tiles Can Merge In each other
 
 Arctic+Grassland/Mountain/Savannah/Swamp/Woods=Tundra
 
@@ -27,3 +27,10 @@ Rainforest+Water=Mangrove
 Water+Woods=Mangrove
 
 Woods+Woods=Rainforest
+
+## Table
+
+X  |  A|  B
+---|---|---
+A  |  X|  C  
+B  |  C|  Y
