@@ -30,7 +30,18 @@ Woods+Woods=Rainforest
 
 ## Table
 
-X  |  A|  B
----|---|---
-A  |  X|  C  
-B  |  C|  Y
+X        |Artic|Beach|Desert|Dunes|Grassland|Hills|Mangrove|Mountains|Rainforest|Savannah|Swamp|Water|Woods
+---------|-----|-----|------|-----|---------|-----|--------|---------|----------|--------|-----|-----|-----
+Artic     |  X|  C  
+Beach     |  C|  Y
+Desert    |
+Dunes     |
+Grassland |
+Hills     |
+Mangrove  |
+Mountains |
+Rainforest|
+Savannah  |
+Swamp     |
+Water     |
+Woods     |
