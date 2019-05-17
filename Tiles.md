@@ -30,18 +30,18 @@ Woods+Woods=Rainforest
 
 ## Table
 
-X         |Arctic|Beach|Desert  |Dunes|Grassland|Hills    |Mangrove|Mountains|Rainforest|Savannah|Swamp|Water|Woods
-----------|------|-----|--------|-----|---------|---------|--------|---------|----------|--------|-----|-----|-----
-Arctic    |  X   |  x  |   x    |  x  |tundra   |    x    |
-Beach     |  x   |  x  |   x    |  x  |    x    |Dunes    |        |
-Desert    |  x   |  x  |   x    |  x  |    x    |    x    |
-Dunes     |  x   |  x  |   x    |  x  |    x    |    x    |
-Grassland |Tundra|  x  |savannah|  x  |hills    |    x    |swamp   |
-Hills     |  x   |dunes|   x    |  x  |    x    |mountains|
-Mangrove  |  x   |  x  |   x    |  x  |swamp    |    x    |
-Mountains |Tundra|  x  |   x    |  x  |    x    |    x    |  
-Rainforest|  x   |  x  |   x    |  x  |    x    |    x    |
-Savannah  |Tundra|  x  |   x    |  x  |savannah |    x    |
-Swamp     |Tundra|  x  |   x    |  x  |    x    |    x    |
-Water     |  x   |  x  |beach   |  x  |swamp    |    x    |
-Woods     |Tundra|  x  |   x    |beach|    x    |    x    |
+X         |Arctic|Beach|Desert  |Dunes|Grassland|Hills    |Mangrove|Mountains|Rainforest|Savannah|Swamp |Water   |Woods
+----------|------|-----|--------|-----|---------|---------|--------|---------|----------|--------|------|--------|-----
+Arctic    |  X   |  x  |   x    |  x  |tundra   |    x    |    x   |tundra   |     x    |tundra  |tundra|    x   |tundra
+Beach     |  x   |  x  |   x    |  x  |    x    |Dunes    |    x   |    x    |     x    |    x   |   x  |    x   |x
+Desert    |  x   |  x  |   x    |  x  |    x    |    x    |    x   |    x    |     x    |    x   |   x  |beach   |x
+Dunes     |  x   |  x  |   x    |  x  |    x    |    x    |    X   |    x    |     x    |    x   |   x  |beach   |x
+Grassland |Tundra|  x  |savannah|  x  |hills    |    x    |swamp   |    x    |     x    |    x   |   x  |swamp   |x
+Hills     |  x   |dunes|   x    |  x  |    x    |mountains|    x   |    x    |     x    |    x   |   x  |    x   |x
+Mangrove  |  x   |  x  |   x    |  x  |swamp    |    x    |    x   |    x    |     x    |    x   |   x  |    x   |  x
+Mountains |Tundra|  x  |   x    |  x  |    x    |    x    |    x   |    x    |     x    |    x   |   x  |arctic  |x
+Rainforest|  x   |  x  |   x    |  x  |    x    |    x    |    x   |    x    |     x    |    x   |   x  |mangrove|x
+Savannah  |Tundra|  x  |   x    |  x  |savannah |    x    |    x   |    x    |     x    |    x   |   x  |    x   |x
+Swamp     |Tundra|  x  |   x    |  x  |    x    |    x    |    x   |    x    |     x    |    x   |   x  |    x   |x
+Water     |  x   |  x  |beach   |  x  |swamp    |    x    |    x   |arctic   |mangrove  |    x   |   x  |    x   |mangrove
+Woods     |Tundra|  x  |   x    |beach|    x    |    x    |    x   |    x    |     x    |    x   |   x  |mangrove|rainforest
