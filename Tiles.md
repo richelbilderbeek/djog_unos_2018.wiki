@@ -30,18 +30,18 @@ Woods+Woods=Rainforest
 
 ## Table
 
-X        |Artic|Beach|Desert|Dunes|Grassland|Hills|Mangrove|Mountains|Rainforest|Savannah|Swamp|Water|Woods
----------|-----|-----|------|-----|---------|-----|--------|---------|----------|--------|-----|-----|-----
-Artic     |  X|  C  
-Beach     |  C|  Y
-Desert    |
-Dunes     |
-Grassland |
-Hills     |
-Mangrove  |
-Mountains |
-Rainforest|
-Savannah  |
-Swamp     |
-Water     |
-Woods     |
+X         |Arctic|Beach|Desert  |Dunes|Grassland|Hills|Mangrove|Mountains|Rainforest|Savannah|Swamp|Water|Woods
+----------|------|-----|--------|-----|---------|-----|--------|---------|----------|--------|-----|-----|-----
+Arctic    |  X   |  x  |   x    |  x  |tundra   |  x  |
+Beach     |  x   |  x  |   x    |  x  |    x    |Dunes|        |
+Desert    |  x   |  x  |   x    |  x  |    x    |
+Dunes     |  x   |  x  |   x    |  x  |    x    |
+Grassland |Tundra|  x  |savannah|  x  |hills    |         |
+Hills     |  x   |dunes|   x    |  x  |    x    |mountains|
+Mangrove  |  x   |  x  |   x    |  x  |swamp    |    x    |
+Mountains |Tundra|  x  |   x    |  x  |    x    |    x    |  
+Rainforest|  x   |  x  |   x    |  x  |    x    |
+Savannah  |Tundra|  x  |   x    |  x  |savannah |
+Swamp     |Tundra|  x  |   x    |  x  |    x    |
+Water     |  x   |  x  |beach   |  x  |swamp    |
+Woods     |Tundra|  x  |   x    |beach|    x    |
