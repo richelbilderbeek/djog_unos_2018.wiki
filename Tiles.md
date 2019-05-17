@@ -1,6 +1,6 @@
 # Tiles
 
-# What Tiles Can Merge In each other
+# What tiles can merge in each other
 
 X         |arctic|beach|desert  |dunes|grassland|hills    |mangrove|mountains|rainforest|savannah|swamp |water   |woods
 ----------|------|-----|--------|-----|---------|---------|--------|---------|----------|--------|------|--------|-----
