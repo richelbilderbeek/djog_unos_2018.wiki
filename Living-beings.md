@@ -10,10 +10,10 @@ Chameleon     |.   |.        |.  |         |.      |.   |.       |.    |.       
 Cow           |.   |.        |.  |Yes      |.      |Yes |.       |.    |.             |.       
 Crocodile     |.   |.        |.  |.        |.      |.   |.       |.    |.             |.        
 Fish          |Yes |.        |.  |.        |.      |.   |.       |.    |.             |Yes       
-Lion          |.   |.        |.  |.        |.      |.   |.       |.    |.             |.                   
 Giraffe       |.   |Yes      |.  |Yes      |.      |Yes |.       |.    |.             |.       
 Goat          |.   |.        |.  |Yes      |.      |.   |.       |.    |.             |.           
 Grass         |.   |.        |Yes|.        |.      |.   |.       |.    |.             |.         
+Lion          |.   |.        |.  |.        |.      |.   |.       |.    |.             |.                   
 Snake         |Yes |.        |.  |.        |.      |.   |.       |.    |.             |.           
 Spider        |Yes |Yes      |.  |.        |.      |.   |.       |.    |Yes           |.     
 Squirrel      |.   |.        |.  |Yes      |.      |.   |.       |Yes  |.             |.         
